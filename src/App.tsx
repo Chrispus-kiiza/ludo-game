@@ -74,9 +74,9 @@ export default function App() {
         setTokens(next)
         setLog(`${current} AI rolled ${d} and moved`)
         if (newPos === 105 && next[current].every(t => t.pos === 105)) { playSound('win'); setWinner(current); return }
-        setTimeout(() => nextTurn(d === 6 || captured), 800)
-      }, 500)
-    }, 700)
+        setTimeout(() => nextTurn(d === 6 || captured), 300)
+      }, 150)
+    }, 200)
     return () => clearTimeout(timer)
   }, [started, turn, thinking])
 
