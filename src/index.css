@@ -1,9 +1,0 @@
-* { box-sizing: border-box; }
-body { margin: 0; font-family: system-ui, -apple-system, sans-serif; background: #f1f5f9; }
-button { font-family: inherit; }
-@keyframes diceShake { 0% { transform: rotate(0deg) scale(1); } 25% { transform: rotate(15deg) scale(1.1); } 50% { transform: rotate(-15deg) scale(1.1); } 75% { transform: rotate(10deg); } 100% { transform: rotate(0deg) scale(1); } }
-.dice-rolling { animation: diceShake 0.5s ease; }
-@keyframes glowPulse { 0% { box-shadow: 0 0 4px gold; } 50% { box-shadow: 0 0 14px gold; } 100% { box-shadow: 0 0 4px gold; } }
-.token-valid { animation: glowPulse 0.8s infinite; }
-@keyframes popIn { from { transform: scale(0.8); opacity: 0; } to { transform: scale(1); opacity: 1; } }
-.pop-in { animation: popIn 0.3s ease; }
